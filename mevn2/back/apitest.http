@@ -1,0 +1,12 @@
+### get all accounts
+GET http://localhost:3000/api/accounts
+
+### save account
+POST http://localhost:3000/api/accounts
+Content-Type: application/json
+
+{
+  "name": "Marko Vesovic",
+  "deposit": 11000,
+  "cCard": "Visa"
+}
